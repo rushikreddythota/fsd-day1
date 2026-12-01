@@ -1,2 +1,0 @@
-My first GitHub project.
-I successfully connected Git with GitHub.
